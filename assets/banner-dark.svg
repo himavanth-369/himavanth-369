@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" role="img" aria-label="Himavanth Mareedu, software developer">
+<style>.s{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,'SF Mono',Consolas,monospace}
+.d{animation:go 7s ease-in-out infinite}@keyframes go{0%{transform:translateX(0)}80%,100%{transform:translateX(1040px)}}
+@media (prefers-reduced-motion:reduce){.d{animation:none}}</style>
+<rect x="1" y="1" width="1198" height="288" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="72" y="92" class="s" font-size="52" font-weight="700" fill="#f0f6fc">Himavanth Mareedu</text>
+<text x="74" y="135" class="s" font-size="23" fill="#9198a1">Software developer. Data and AI tools that run on your own machine.</text>
+<line x1="80" y1="222" x2="1120" y2="222" stroke="#30363d" stroke-width="2"/>
+<circle cx="80" cy="222" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><text x="80" y="256" text-anchor="middle" class="m" font-size="17" fill="#9198a1">question</text><circle cx="340" cy="222" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><text x="340" y="256" text-anchor="middle" class="m" font-size="17" fill="#9198a1">plan</text><circle cx="600" cy="222" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><text x="600" y="256" text-anchor="middle" class="m" font-size="17" fill="#9198a1">check</text><circle cx="860" cy="222" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><text x="860" y="256" text-anchor="middle" class="m" font-size="17" fill="#9198a1">run</text><circle cx="1120" cy="222" r="7" fill="#0d1117" stroke="#58a6ff" stroke-width="2"/><text x="1120" y="256" text-anchor="middle" class="m" font-size="17" fill="#9198a1">answer</text>
+<circle class="d" cx="80" cy="222" r="4" fill="#58a6ff"/>
+</svg>

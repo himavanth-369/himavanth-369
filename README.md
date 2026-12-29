@@ -1,53 +1,52 @@
-# Himavanth Mareedu
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Himavanth Mareedu, software developer. Data and AI tools that run on your own machine." width="100%">
+</picture>
 
-**Software engineering · AI/ML · data-driven applications**
+B.Tech 2026 graduate in Artificial Intelligence and Machine Learning, based in Hyderabad. I build with Python and SQL, and I'm writing a desktop app in Rust and TypeScript. **Open to entry-level software, AI and data roles.**
 
-B.Tech graduate in Artificial Intelligence and Machine Learning (2026), based in Hyderabad, India. I build practical software projects, with a current focus on Python, backend fundamentals, local-first applications, and applied AI.
+[LinkedIn](https://www.linkedin.com/in/himavanth-mareedu) &nbsp;/&nbsp; [Email](mailto:himavanth.0369@gmail.com)
 
-I’m interested in **entry-level software engineering and AI/data roles** where I can work on real product problems and grow as an engineer.
+<br>
 
----
+## ChatBI
 
-## Selected work
+**Ask a spreadsheet questions in plain English.** A local model writes the Pandas code, the app checks it and runs it, and you get the answer with a chart.
 
-### [ChatBI](https://github.com/himavanth-369/chatbi)
-
-Ask questions about CSV and Excel datasets in plain English. ChatBI turns a question into a constrained pandas analysis, validates the generated plan, executes the computation, and presents the result with a chart.
-
-- Local-first analysis with a rule-based fallback when no model is configured.
-- Optional local GGUF inference through `llama-cpp-python`.
-- Flask · Python · Pandas · llama.cpp · JavaScript
+`Python` `Flask` `Pandas` `llama.cpp` `Matplotlib`
 
 <a href="https://github.com/himavanth-369/chatbi">
-  <img src="https://raw.githubusercontent.com/himavanth-369/chatbi/main/docs/screenshots/chat.png" alt="ChatBI analysing a sample dataset and presenting a chart" width="720">
+  <img src="https://raw.githubusercontent.com/himavanth-369/chatbi/main/docs/screenshots/chat.png" alt="ChatBI answering a question about sales data with a chart" width="100%">
 </a>
 
-### In development
+[View the code](https://github.com/himavanth-369/chatbi) &nbsp;/&nbsp; [How it works](https://github.com/himavanth-369/chatbi/blob/main/CODE_GUIDE.md)
 
-**Peakflow** — A local-first desktop workspace for tasks, projects, notes, calendar planning, and focus sessions. Built with Tauri, Rust, React, TypeScript, and SQLite.
+<br>
 
-**Job Application Assistant** — A human-in-the-loop job-search tool that imports listings, evaluates trust and eligibility, matches them against a verified profile, and prepares application documents for manual review.
+## Peakflow &nbsp;<sup>BETA</sup>
 
-These repositories are private while development continues.
+**A local-first desktop workspace for focused work.** No account and no network needed; data stays in a local SQLite database.
 
----
+| Area | What it does |
+|:--|:--|
+| Focus | Pomodoro, custom timers, stopwatch, session history |
+| Plan | Tasks, subtasks, projects, calendar, availability |
+| Write | Markdown notes linked to projects |
+| Find | Search across the workspace with `Ctrl+K` |
 
-## Technical interests
+`Rust` `Tauri` `React` `TypeScript` `SQLite`
 
-| Area | Tools and technologies |
-|---|---|
-| Languages | Python, SQL; currently learning C++ |
-| Backend and data | Flask, FastAPI, Pandas, SQLite, SQLAlchemy |
-| AI and local inference | llama.cpp, GGUF, Ollama |
-| Desktop and web | React, TypeScript, Tauri |
-| Developer tools | Git, GitHub, Linux (Arch), Windows |
+<sub>Windows first, Linux and macOS planned. The repository is private until version 1.</sub>
 
-## Currently improving
+<br>
 
-- Data structures and algorithms in C++.
-- Backend engineering, system design, and testing.
-- Building, documenting, and validating complete software projects.
+## Toolbox
 
----
+| | |
+|:--|:--|
+| **Languages** | Python, SQL, Rust, TypeScript, JavaScript |
+| **Data and AI** | Pandas, Matplotlib, Power BI, llama.cpp |
+| **Apps and storage** | Flask, React, Tauri, SQLite |
+| **Workflow** | Git, GitHub Actions, Linux (Arch), Windows |
 
-[LinkedIn](https://www.linkedin.com/in/himavanth-mareedu) · [GitHub](https://github.com/himavanth-369)
+<sub>Now learning: C++ for data structures and algorithms.</sub>
